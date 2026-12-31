@@ -8,7 +8,10 @@ Builder of **Frostchain**, **Qoin** and **[finux.tech](https://finux.tech)**. I 
 | --- | --- |
 | [Graysons Vault](https://github.com/FrosTether/Graysons-Wallet) | Android wallet, node and tone-gated miner for Qoin (QNR) on Frostchain |
 | [Get Qoin](https://github.com/FrosTether/Getqoin) | The [get.finux.tech](https://get.finux.tech) page: download Graysons Vault and start mining |
-| [FrostChain-core](https://github.com/FrosTether/FrostChain-core) | FrostBytes miner tiers (Delta / Alpha / Theta) and contracts scaffold |
+| [FrostQore](https://github.com/FrosTether/frost-qore) | Start here for FrostQoin node, wallet, miner, relay and Google-Qore work |
+| [FrostAIGPT](https://github.com/FrosTether/FrostAIGPT) | FrozenGPT web workspace and Android web wrapper |
+| [Frozen AI](https://github.com/FrosTether/frozen-ai) | Local assistant for Windows and Android |
+| [FrozenOpus](https://github.com/FrosTether/FrozenOpus) | Android messenger built from Fossify |
 | [Qoin Maker](https://github.com/FrosTether/qoin) | Source-available generator for standard, inspectable ERC-20 contracts |
 | [Finux](https://github.com/FrosTether/Finux) | Experimental Android OS layer and toolkit for the Frost ecosystem |
 | [Frostcoin Network (FCN) client](https://github.com/FrosTether/Frostcoin-FCN-client) | Experimental browser audio mining client for Frostchain |
